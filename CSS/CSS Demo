@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Recap Today</title>
+
+    <style>
+        * {
+            font-size: 1rem;
+        }
+
+        body {
+            background-color: lightgreen;
+            padding: 10px;
+        }
+
+        body {
+            background-color: lightblue;
+            color: black;
+        }
+
+        p {
+            color: yellow;
+        }
+
+        .main-nav {
+            background-color: red;
+            color: white;
+        }
+
+
+        #sub-nav {
+            background-color: blue;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="main-nav">
+        <ul style="list-style-type: none;">
+            <li>Home</li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <header>
+                <h1>Linda Mwananchi</h1>
+                <p>Protecting People's Rights</p>
+
+                <nav class="main-nav">
+                    <ul style="list-style-type: none;">
+                        <li>Check our manifesto</li>
+                        <li>OutReach Programs</li>
+                        <li>Support and Campaigns</li>
+                    </ul>
+                </nav>
+            </header>
+
+            <hr>
+            <quote>Tuko hapa kulinda kenya.</quote>
+
+            <p style="color: red;">Sifuna said: <em>Lets Protect Kenya</em></p>
+
+
+        </section>
+
+        <section>
+            <nav id="sub-nav">
+                <ul style="list-style-type: none;">
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Gallery</li>
+                </ul>
+            </nav>
+
+            <h2>Our Gallery</h2>
+
+            <div id="gallery">
+                <figure>
+                    <img height="100" width="100"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBV_nsatETRrh5ybzgxYVMrjJpv2NBMfgtpKWoZtnKAg&s=10"
+                        alt="Kenya">
+                    <figcaption>Kenya</figcaption>
+                </figure>
+
+                <figure>
+                    <img height="100" width="100"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBV_nsatETRrh5ybzgxYVMrjJpv2NBMfgtpKWoZtnKAg&s=10"
+                        alt="Kenya">
+                    <figcaption>Kenya</figcaption>
+                </figure>
+
+                <figure>
+                    <img height="100" width="100"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBV_nsatETRrh5ybzgxYVMrjJpv2NBMfgtpKWoZtnKAg&s=10"
+                        alt="Kenya">
+                    <figcaption>Kenya</figcaption>
+                </figure>
+
+            </div>
+
+            <div>
+                <img height="100" width="100"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBV_nsatETRrh5ybzgxYVMrjJpv2NBMfgtpKWoZtnKAg&s=10"
+                    alt="Kenya">
+                <img height="100" width="100"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBV_nsatETRrh5ybzgxYVMrjJpv2NBMfgtpKWoZtnKAg&s=10"
+                    alt="Kenya">
+                <img height="100" width="100"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBV_nsatETRrh5ybzgxYVMrjJpv2NBMfgtpKWoZtnKAg&s=10"
+                    alt="Kenya">
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright © 2026 Linda Mwananchi</p>
+    </footer>
+
+
+
+</body>
+
+
+</html>

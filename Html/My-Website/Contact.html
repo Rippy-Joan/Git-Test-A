@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en Us">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="CSS/Styles.CSS" rel="stylesheet" type="text/CSS">
+    <title>My website</title>
+</head>
+
+<body>
+    <header>
+        <h1> RIPPY JOAN</h1>
+        <nav>
+            <ul>
+                <li><a href="Index.html">Home></a></li>
+                <li><a href="Contact.html">Contact</a></li>
+                <li><a href="About.html">About</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <form action="submit" method="post">
+        <div>
+            <label for="name">NAME:</label>
+            <input type="text" id="name" name="name" required><br><br>
+        </div>
+        <div>
+            <label for="email">EMAIL:</label>
+            <input type="email" id="email" name="email" required><br><br>
+        </div>
+        <div>
+            <label for="subject">SUBJECT:</label>
+            <select id="subject" name="subject" required>
+                <option value="">Select a Subject</option>
+                <option value="general">General Inquiry</option>
+                <option vaue="feedback">Feedback</option>
+                <option value="support">Support</option>
+            </select><br><br>
+        </div>
+        <div>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" cols="60" required></textarea><br><br>
+
+        </div>
+
+        <input type="submit" value="SUBMIT"
+    </form>
+
+
+
+
+    <footer>
+        <p>&copy; 2026 Rippy Joan. All rights reserved.</p>
+    </footer>
+
+
+
+</body>
+
+</html>
